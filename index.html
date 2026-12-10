@@ -33,13 +33,13 @@
         var buildUrl = "Build";
         var config = {
           arguments: [],
-          dataUrl: buildUrl + "/1ffabbfff078e0b2c4f4c81029720309.data.unityweb",
+          dataUrl: buildUrl + "/ef6d673af5be2b716c428021db83cb09.data.unityweb",
           frameworkUrl: buildUrl + "/a1681338e0cddbd4145d9728ad9c5b84.framework.js.unityweb",
-          codeUrl: buildUrl + "/fbb093a85924a3860798ee7550f0568c.wasm.unityweb",
+          codeUrl: buildUrl + "/d80711a3baf499fcb87ed443fb2bc06f.wasm.unityweb",
           streamingAssetsUrl: "StreamingAssets",
           companyName: "DirtyHooper",
           productName: "DirtyHooper",
-          productVersion: "1.4.9",
+          productVersion: "1.4.10",
           autoSyncPersistentDataPath: true,      // 存档（出战角色、技能配置、战绩）写进浏览器，下次打开还在
           showBanner: function (msg, type) { if (type == "error") alert(msg); else console.warn(msg); }
         };
@@ -48,7 +48,7 @@
         window.addEventListener("beforeunload", function (e) { if (started) { e.preventDefault(); e.returnValue = ""; } });
         canvas.addEventListener("pointerdown", function () { canvas.focus(); });
         var script = document.createElement("script");
-        script.src = buildUrl + "/710452c4bf69a4b5f8b5a7c31c947b14.loader.js";
+        script.src = buildUrl + "/559f829d4d9b1beff1d6a9b1b3fd64cb.loader.js";
         script.onload = function () {
           createUnityInstance(canvas, config, function (p) {
             document.querySelector("#fill").style.width = (100 * p) + "%";
